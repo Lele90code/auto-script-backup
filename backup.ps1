@@ -1,0 +1,1 @@
+.\backup.ps1 -SourceDir "C:\Cartella" -DestDir "C:\Backup"

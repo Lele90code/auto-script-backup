@@ -1,0 +1,1 @@
+./backup.sh /cartella/sorgente /cartella/destinazione
